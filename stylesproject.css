@@ -1,0 +1,116 @@
+body {
+    background: linear-gradient(135deg, #ffe0f0, #fff4c2, #d6f5ff);
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #3b1f2b;
+    margin: 0;
+    padding: 0;
+}
+.nav {
+    background: linear-gradient(to right, #ff69b4, #ffd700);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    position: sticky;
+    top: 0;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 20px;
+    padding: 12px 20px;
+    border-radius: 12px;
+    background-color: rgba(255,255,255,0.2);
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    background-color: white;
+    color: #ff1493;
+    transform: scale(1.1);
+}
+.nav {
+    background-color: #111;
+    padding: 15px;
+    text-align: center;
+}
+
+.nav a {
+    color: #ffccf2;
+    text-decoration: none;
+    margin: 15px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #ff69b4;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.content-box {
+    background-color: white;
+    margin: 30px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 20px;
+    box-shadow: 0 0 15px gray;
+}
+
+.harry-img {
+    width: 300px;
+    border-radius: 20px;
+    display: block;
+    margin: 20px auto;
+}
+
+.video-box {
+    background-color: #fff7d6;
+    margin: 30px auto;
+    padding: 25px;
+    width: 80%;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.quote-box {
+    background-color: #d6f5ff;
+    margin: 30px auto;
+    padding: 25px;
+    width: 80%;
+    border-left: 10px solid #ff69b4;
+    font-size: 22px;
+    font-style: italic;
+}
+
+.tableau-box {
+    background-color: white;
+    margin: 30px auto;
+    padding: 25px;
+    width: 90%;
+    border-radius: 20px;
+    box-shadow: 0 0 15px gray;
+}
+
+h2 {
+    color: #c2185b;
+    font-family: Arial, sans-serif;
+}
+
+ol {
+    font-size: 18px;
+}
+
+ul {
+    color: #7b1fa2;
+}

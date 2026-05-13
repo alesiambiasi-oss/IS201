@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alesia Biasi Resume</title>
+
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .nav {
+    background: linear-gradient(to right, #8d838d, #8d838d);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    position: sticky;
+    top: 0;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 20px;
+    padding: 12px 20px;
+    border-radius: 12px;
+    background-color: rgba(255,255,255,0.2);
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    background-color: white;
+    color: #ff1493;
+    transform: scale(1.1);
+}
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #ece9e4;
+      color: #2f2f2f;
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
+
+    .resume-container {
+      max-width: 950px;
+      margin: auto;
+      background-color: #ffffff;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    }
+
+    .top-bar {
+      height: 10px;
+      background-color: #7b746b;
+    }
+
+    .resume-content {
+      padding: 50px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .header h1 {
+      font-size: 48px;
+      color: #2b2b2b;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .header p {
+      color: #6d6a66;
+      font-size: 18px;
+      font-weight: 300;
+    }
+
+    .contact-info {
+      margin-top: 18px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .contact-info p {
+      background-color: #f5f3f0;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: 1px solid #e5dfd8;
+      font-size: 15px;
+      color: #5c5955;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 24px;
+      color: #4f4b46;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #ddd6cf;
+      letter-spacing: 1px;
+    }
+
+    h3 {
+      font-size: 20px;
+      color: #2f2f2f;
+      margin-bottom: 4px;
+    }
+
+    .sub-info {
+      color: #7a756f;
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    .job {
+      margin-bottom: 30px;
+      padding: 18px;
+      border-radius: 12px;
+      background-color: #f8f6f3;
+      border: 1px solid #ebe6e0;
+      transition: 0.3s ease;
+    }
+
+    .job:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .skill-box {
+      background-color: #f5f3f0;
+      border: 1px solid #e5dfd8;
+      padding: 14px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: 500;
+      color: #4a4743;
+      transition: 0.3s ease;
+    }
+
+    .skill-box:hover {
+      background-color: #ebe6df;
+      transform: scale(1.02);
+    }
+
+    .education-card {
+      background-color: #f8f6f3;
+      border: 1px solid #ebe6e0;
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+
+    .profile-text {
+      font-size: 17px;
+      color: #4d4a46;
+    }
+
+    .footer {
+      text-align: center;
+      padding-top: 20px;
+      color: #7a756f;
+      font-size: 14px;
+      border-top: 1px solid #ddd6cf;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 768px) {
+
+      .resume-content {
+        padding: 30px;
+      }
+
+      .header h1 {
+        font-size: 38px;
+      }
+
+      h2 {
+        font-size: 22px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="nav">
+        <a href="projectfun.html">Harry's House</a>
+        <a href="harrystylesgame.html">Game</a>
+    </div>
+
+  <div class="resume-container">
+
+    <div class="top-bar"></div>
+
+    <div class="resume-content">
+
+      <div class="header">
+
+        <h1>Alesia Biasi</h1>
+
+        <p>
+          Digital Marketing Student • Branding • Content Creation • Social Media Strategy
+        </p>
+
+        <div class="contact-info">
+          <p>📍 Parowan, Utah</p>
+          <p>📞 435-590-4116</p>
+          <p>✉️ alesiambiasi@gmail.com</p>
+        </div>
+
+      </div>
+
+      <section>
+
+        <h2>Profile</h2>
+
+        <p class="profile-text">
+          Digital marketing student with a strong interest in branding,
+          content creation, and social media strategy. Recently returned
+          from an 18-month LDS mission where I developed communication,
+          leadership, adaptability, and problem-solving skills. Passionate
+          about helping brands connect with audiences through meaningful
+          digital content while continuing to grow professionally in the
+          marketing field.
+        </p>
+
+      </section>
+
+      <section>
+
+        <h2>Education</h2>
+
+        <div class="education-card">
+          <h3>Utah Valley University</h3>
+          <p>Bachelor of Digital Marketing</p>
+          <p class="sub-info">Expected Graduation: Fall 2028</p>
+        </div>
+
+        <div class="education-card">
+          <h3>Taylor Andrews Academy</h3>
+          <p>Cosmetology License</p>
+          <p class="sub-info">August 2022 – August 2023</p>
+        </div>
+
+        <div class="education-card">
+          <h3>Parowan High School</h3>
+          <p>High School Diploma</p>
+          <p class="sub-info">August 2018 – May 2022</p>
+        </div>
+
+      </section>
+
+      <section>
+
+        <h2>Work Experience</h2>
+
+        <div class="job">
+
+          <h3>Sales Associate</h3>
+
+          <p class="sub-info">
+            Christensen's Department Store • Cedar City, UT • May 2025 – August 2025
+          </p>
+
+          <ul>
+            <li>Provided excellent customer service and created positive shopping experiences.</li>
+            <li>Processed transactions, returns, and cash handling accurately and efficiently.</li>
+            <li>Helped meet sales goals through product recommendations and promotions.</li>
+            <li>Worked collaboratively with team members to maintain store operations.</li>
+          </ul>
+
+        </div>
+
+        <div class="job">
+
+          <h3>Full-Time Missionary</h3>
+
+          <p class="sub-info">
+            The Church of Jesus Christ of Latter-day Saints • Knoxville, Tennessee • Nov 2023 – Apr 2025
+          </p>
+
+          <ul>
+            <li>Taught and mentored individuals from diverse backgrounds.</li>
+            <li>Managed schedules, planning, and community outreach efforts.</li>
+            <li>Developed leadership, communication, and teamwork skills.</li>
+            <li>Built strong adaptability and discipline through structured service.</li>
+          </ul>
+
+        </div>
+
+        <div class="job">
+
+          <h3>Sales Associate</h3>
+
+          <p class="sub-info">
+            Target • St. George, UT • Aug 2022 – Dec 2022
+          </p>
+
+          <ul>
+            <li>Assisted customers and maintained a clean, organized sales floor.</li>
+            <li>Worked efficiently in a fast-paced retail environment.</li>
+            <li>Demonstrated strong communication and customer service skills.</li>
+          </ul>
+
+        </div>
+
+        <div class="job">
+
+          <h3>Dance Teacher</h3>
+
+          <p class="sub-info">
+            Sunshine Dance Studio • Parowan, UT • Aug 2021 – May 2022
+          </p>
+
+          <ul>
+            <li>Helped students improve technique, posture, stamina, and performance.</li>
+            <li>Assisted with choreography for ballet, jazz, and contemporary classes.</li>
+            <li>Encouraged student growth through coaching and mentorship.</li>
+          </ul>
+
+        </div>
+
+      </section>
+
+      <section>
+
+        <h2>Skills</h2>
+
+        <div class="skills-grid">
+
+          <div class="skill-box">Leadership</div>
+          <div class="skill-box">Public Speaking</div>
+          <div class="skill-box">Team Collaboration</div>
+          <div class="skill-box">Social Media Strategy</div>
+          <div class="skill-box">Content Creation</div>
+          <div class="skill-box">Customer Service</div>
+          <div class="skill-box">Critical Thinking</div>
+          <div class="skill-box">Time Management</div>
+          <div class="skill-box">Organization</div>
+          <div class="skill-box">Adaptability</div>
+
+        </div>
+
+      </section>
+
+      <div class="footer">
+        References available upon request
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
